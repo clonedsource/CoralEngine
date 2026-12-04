@@ -1,3 +1,5 @@
+use CoralEngine::run; // Retrieved from lib.rs.
+
 fn main() {
-    println!("Hello, world!");
+    run().unwrap();
 }
